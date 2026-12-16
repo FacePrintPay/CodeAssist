@@ -1,27 +1,14 @@
 # CodeAssist
 
-- CODE_OF_CONDUCT.md
-- CONTRIBUTING.md
-- vercel.json
-- .aios/blueprint.md
-- .aios/manifest.json
-- app/release/output-metadata.json
-- app/src/main/assets/textmate/darcula.json
-- app/src/main/assets/textmate/groovy/language-configuration.json
-- app/src/main/assets/textmate/java/language-configuration.json
-- app/src/main/assets/textmate/java/syntaxes/java.tmLanguage.json
-- app/src/main/assets/textmate/json/language-configuration.json
-- app/src/main/assets/textmate/json/syntaxes/json.tmLanguage.json
-- app/src/main/assets/textmate/kotlin/language-configuration.json
-- app/src/main/assets/textmate/xml/language-configuration.json
-- app/src/main/assets/textmate/xml/syntaxes/xml.tmLanguage.json
-- changelogs/0.2.5/changelogs.md
-- changelogs/0.2.6/changelog.md
-- changelogs/0.2.7/changelog.md
-- changelogs/0.2.8/changelog.md
-- changelogs/0.2.9/changelog.md
-- docs/index.md
-- layout-preview/src/test/resources/output/CardView.json
-- layout-preview/src/test/resources/output/ConstraintLayout.json
-- prompts/aios_core.md
-- scripts/aios_bootstrap.sh
+**Sovereign AIOS Node** • `FacePrintPay/CodeAssist` • License: `Apache-2.0`
+
+- **Forked Dependent Of:** `tyron12233/CodeAssist` (Original Developer: `@tyron12233`)
+## Sovereign AIOS Vertical Integration
+- **Layer:** `LAYER_3_PORTALS_CANVAS` — End-user web portal, interactive canvas & sponsorship UI.
+- **Connected Obsidian WebView:** [Open Obsidian Vault WebView](https://github.io?node=CodeAssist&repo=FacePrintPay/CodeAssist)
+- **Full System Graph (`graph_data.json.gz`):** [Open C25 Graph Viewer](https://github.io?node=CodeAssist&repo=FacePrintPay/CodeAssist)
+- **Chained Entrypoint:** `./entrypoint_chain.sh` (`schema.sql` -> `app.py` -> `index.html`)
+- **Assets:** `canvas.html` | `sponsorship.html` | `notebooks/CodeAssist_aios.ipynb` | `Dockerfile` | `vercel.json`
+
+## Verified Codebase Stack (11762 Files)
+`{"HTML": 42, "CSS": 1, "SQL": 1, "Shell": 1}`

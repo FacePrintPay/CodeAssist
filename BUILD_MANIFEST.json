@@ -1,0 +1,11 @@
+{
+  "node": "CodeAssist",
+  "repo": "FacePrintPay/CodeAssist",
+  "docker": "Dockerfile",
+  "vercel": "vercel.json",
+  "notebook": "notebooks/CodeAssist_aios.ipynb",
+  "canvas": "canvas.html",
+  "sponsorship": "sponsorship.html",
+  "files": 11762,
+  "ts": "2026-12-16T12:58:17Z"
+}
